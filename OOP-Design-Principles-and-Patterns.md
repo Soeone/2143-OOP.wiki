@@ -5,6 +5,8 @@ Object-Oriented Design Principles are guidelines used to create software that is
 # SOLID Principles
 The SOLID Principles are five design principles that help developers build scalable and maintainable object-oriented systems.
 
+<img width="843" height="500" alt="SingleResponsibility2" src="https://github.com/user-attachments/assets/a36e6e3e-250b-4397-8ca7-4e3e0cc99806" />
+
 
 # Single Responsibility Principle
 The Single Responsibility Principle states that a class should only have one reason to change, meaning that it should focus on one responsibility or task.
@@ -82,3 +84,11 @@ Metaprogramming and Reflection involves writing programs that can examine, modif
 
 # Aspect-Oriented Programming (AOP)
 Aspect-Oriented Programming is a programming paradigm that separates cross-cutting concerns into reusable components known as aspects like such as logging or security.
+
+(Sources Used) 
+1. https://learn.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/microservice-application-layer-web-api-design
+2. https://www.geeksforgeeks.org/system-design/solid-principle-in-programming-understand-with-real-life-examples/
+3. https://learn.microsoft.com/en-us/archive/msdn-magazine/2011/march/msdn-magazine-the-working-programmer-multiparadigmatic-net-part-6-reflective-metaprogramming
+4. https://refactoring.guru/design-patterns/behavioral-patterns?utm_source=chatgpt.com 
+5. https://learn.microsoft.com/en-us/shows/visual-studio-toolbox/design-patterns-singleton
+6. https://learn.microsoft.com/en-us/shows/visual-studio-toolbox/design-patterns-factories
