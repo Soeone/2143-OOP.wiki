@@ -35,7 +35,7 @@ Constructors are special methods that are automatically called when the object i
 Destructores are special methods that are used when the object is destroyed. The main purpose is to release resources such as memory in order to prevent overflow. 
 
 # Encapsulation
-Encapsulation is a concept used for bundling data and methods togetherto 'encapsulate' it's data in order to restrict access to internal state. 
+Encapsulation is a concept used for bundling data and methods together to 'encapsulate' it's data in order to restrict access to internal state. 
 There are 3 access modifiers that are encfoced by called private, protected, and public.
 
 # Inheritance 
