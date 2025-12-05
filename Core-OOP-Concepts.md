@@ -56,7 +56,7 @@ When operater overloading, you use operators to give custom meanings to user-def
 # Multiple Inheritance
 Multiple Inheritances are used in classes that can be used to inherit for more than one parent class. Not all languages support multiple inheritance usage. 
 
-# Abstract Classes and Methods
+# Abstract Classes and Abstract Methods
 
 ## Abstract Class 
 Abstract Class are classes that cannot be instantiated and is meant to be subclassed that can also be contained using abstract and non-abstract methods.
