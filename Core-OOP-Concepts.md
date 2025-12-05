@@ -28,7 +28,7 @@ Static Variables are shared by all instances of the class.
 
 # Constructors and Destructors
 
-Constructor and Destructor Graph:
+Constructor and Destructor Graph when it is called and destroyed:
 
 <img width="300" height="168" alt="jBy1n9sB3GfAMlweKIGsu_431Tbk66Cstm_GrNg61wa8UoYCpckUDrJbzJ0jhYhscPa4ZHvaw8qAg7nihOkp8TdgrBGxCMM2ePh17mothS1292_dqjiZVw7k1sEjTh-OcVQG9d2-_NWUEZrLlvdtcw" src="https://github.com/user-attachments/assets/8918cd65-53ad-43dd-b344-d701eba22a3b" />
 
