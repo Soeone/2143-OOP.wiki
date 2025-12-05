@@ -68,10 +68,10 @@ Multiple Inheritances are used in classes that can be used to inherit for more t
 # Abstract Classes and Abstract Methods
 
 ## Abstract Class 
-Abstract Class are classes that cannot be instantiated and is meant to be subclassed that can also be contained using abstract and non-abstract methods.
+Abstract Classes are classes that cannot be instantiated and is meant to be subclassed that can also be contained using abstract and non-abstract methods and they also have at least one pure virtual function.
 
 ## Abstract Method
-Abstract Method are methods that are declared without using any implementation anmd can by only accessed by subclasses. 
+Abstract Methods are methods that are declared without using any implementation anmd can by only accessed by subclasses. 
 
 # Interfaces 
 Interfaces uses a define set of methods that classes must use to implment as they also contain method signaturess that dont use implementations in order to encourage strict code structure and multiple inheritances of the behavior.
