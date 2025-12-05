@@ -10,6 +10,9 @@ Garbage Collections are used as a tool that automatically removes unused objects
 ## Pointers
 Pointers are used to store memory addresses instead of values by allowing direct control of memory in languages like C and C++.
 
+<img width="1000" height="500" alt="PointersinC" src="https://github.com/user-attachments/assets/7f0ca293-1b33-497a-878c-59657220e0dd" />
+
+
 
 # Automatic and Manual Memory Allocation
 
@@ -30,3 +33,4 @@ when no longer needed.
 1. https://learn.microsoft.com/en-us/cpp/cpp/pointers-cpp?view=msvc-170
 2. https://learn.microsoft.com/en-us/dotnet/standard/automatic-memory-management
 3. https://learn.microsoft.com/en-us/windows/win32/memory/comparing-memory-allocation-methods
+4. https://www.geeksforgeeks.org/cpp/cpp-dereferencing
