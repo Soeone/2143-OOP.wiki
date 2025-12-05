@@ -42,6 +42,9 @@ Destructores are special methods that are used when the object is destroyed. The
 Encapsulation is a concept used for bundling data and methods together to 'encapsulate' it's data in order to restrict access to internal state. 
 There are 3 access modifiers that are encfoced by called private, protected, and public.
 
+<img width="595" height="374" alt="1701178466609" src="https://github.com/user-attachments/assets/90d16c12-eb7a-44db-a336-9d9549712bef" />
+
+
 # Inheritance 
 Inheritance is used to where a class acquires the properties and behaviors of another class. As usually named as child/parent classes, it promotes code reuse and hierarchical relationships in programming. 
 
@@ -88,3 +91,4 @@ A Dynamic Dispatch is a process of selecting corrected method implemtnation base
 1. https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions?view=msvc-170
 2. https://tapkaa.com/2013/02/c-sample-code-to-display-operator-overloading (Image)
 3. https://www.educative.io/answers/constructor-and-destructor-calling-order-using-inheritance-in-cpp (Image) 
+4. https://www.linkedin.com/pulse/mastering-encapsulation-c-leveraging-access-robust-code-grigoras-qfmhe (Image)
