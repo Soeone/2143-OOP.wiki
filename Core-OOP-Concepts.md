@@ -5,3 +5,65 @@ A Class is a set of properites and behaviors that is also called variables and m
 
 ## Object
 An object is an instance of a class that contains it's own data
+
+# Instance Variable
+An Instance Varaible is a variable that belongs to a specific object that recives it's own copies of it's own veriables. 
+
+# Member Variables
+Member Variables are variables that is defined inside a class that represents data and attributes of a class or object. 
+
+# Class Variables
+Class Variables are variables that is shared by all instances of the class as it belongs to the class itself. 
+
+# Methods 
+These are functions that are defined in the class itself as it describes the behavior of the object that is created from the class itself. 
+
+## Static Methods and Static Variables 
+
+# Static Methods 
+Static Methods are methods that belongs to the class rather then to the object as they cannot access the variables themselves.
+
+# Static Variables
+Static Variables are shared by all instances of the class. 
+
+## Constructors and Destructors
+
+# Constructors
+Constructors are special methods that are automatically called when the object is created as it cannot access the instance variables directly. 
+
+# Destructor 
+Destructores are special methods that are used when the object is destroyed. The main purpose is to release resources such as memory in order to prevent overflow. 
+
+# Encapsulation
+Encapsulation is a concept used for bundling data and methods togetherto 'encapsulate' it's data in order to restrict access to internal state. 
+There are 3 access modifiers that are encfoced by called private, protected, and public.
+
+# Inheritance 
+Inheritance is used to where a class acquires the properties and behaviors of another class. As usually named as child/parent classes, it promotes code reuse and hierarchical relationships in programming. 
+
+# Polymorphism
+Polymorphism is used when you use a function, method, or operator in order to make it behave differently from the object that invokes it.
+
+# Overloading
+A basic term that means giving multiple definitions for the same name with different parameters or types. 
+  
+# Method Overloading
+When you use method overloading in programming, you define mutliple methods using different parameter lists but it uses the same name. This occurs at complie time when you run the program. 
+
+# Operator Overloading
+When operater overloading, you use operators to give custom meanings to user-defined objects.
+
+# Multiple Inheritance
+Multiple Inheritances are used in classes that can be used to inherit for more than one parent class. Not all languages support multiple inheritance usage. 
+
+## Abstract Classes and Methods
+
+# Abstract Class 
+Abstract Class are classes that cannot be instantiated and is meant to be subclassed that can also be contained using abstract and non-abstract methods.
+
+# Abstract Method
+Abstract Method are methods that are declared without using any implementation anmd can by only accessed by subclasses. 
+
+# Interface 
+
+ 
