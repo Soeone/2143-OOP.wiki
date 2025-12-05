@@ -52,6 +52,7 @@ When you use method overloading in programming, you define mutliple methods usin
 
 # Operator Overloading
 When operater overloading, you use operators to give custom meanings to user-defined objects.
+<img width="626" height="620" alt="Operator-Overloading-Example-Source-Code-in-C++" src="https://github.com/user-attachments/assets/15740533-3314-44c6-a813-97eabf29ade2" />
 
 # Multiple Inheritance
 Multiple Inheritances are used in classes that can be used to inherit for more than one parent class. Not all languages support multiple inheritance usage. 
@@ -77,3 +78,7 @@ A virtual table is used in used by programming languages such as C++ in order to
 
 ## Dynamic Dispatch
 A Dynamic Dispatch is a process of selecting corrected method implemtnation based on the objects actual type of runtime. 
+
+(Sources Used) 
+1. https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions?view=msvc-170
+2. https://tapkaa.com/2013/02/c-sample-code-to-display-operator-overloading/ (Image)
