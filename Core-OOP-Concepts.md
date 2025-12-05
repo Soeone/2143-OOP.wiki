@@ -67,13 +67,13 @@ Abstract Method are methods that are declared without using any implementation a
 # Interfaces 
 Interfaces uses a define set of methods that classes must use to implment as they also contain method signaturess that dont use implementations in order to encourage strict code structure and multiple inheritances of the behavior.
 
-## Virtual Functions (V-Table and Dynamic Dispatch)
+# Virtual Functions (V-Table and Dynamic Dispatch)
 
-# Virtual Functions 
+## Virtual Functions 
 Virtual Function are used as a way to keep a base class that can also be used to override a subclass.
 
-# V-Table (Virtual Table)
+## V-Table (Virtual Table)
 A virtual table is used in used by programming languages such as C++ in order to determine what should overide the methoed when it executed at runtime. 
 
-# Dynamic Dispatch
+## Dynamic Dispatch
 A Dynamic Dispatch is a process of selecting corrected method implemtnation based on the objects actual type of runtime. 
