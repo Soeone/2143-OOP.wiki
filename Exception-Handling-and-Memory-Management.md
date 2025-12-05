@@ -26,5 +26,7 @@ new/delete in C++ in order to give them full control of the program but it also 
 Smart Pointers are objects in C++ that manage dynamic memory automatically for the user in order to be sure that they ensure memory is safely released 
 when no longer needed.
 
-(Sources) 
-1. https://www.w3schools.com/cpp/cpp_pointers.asp
+(Sources Used) 
+1. https://learn.microsoft.com/en-us/cpp/cpp/pointers-cpp?view=msvc-170
+2. https://learn.microsoft.com/en-us/dotnet/standard/automatic-memory-management
+3. https://learn.microsoft.com/en-us/windows/win32/memory/comparing-memory-allocation-methods
