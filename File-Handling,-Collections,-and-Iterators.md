@@ -26,4 +26,5 @@ compile time which makes them powerful but complex.
 
 (Sources Used)
 1. https://www3.ntu.edu.sg/home/ehchua/programming/cpp/cp10_IO.html
-2.
+2. https://learn.microsoft.com/en-us/cpp/standard-library/iterators
+3. https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp
