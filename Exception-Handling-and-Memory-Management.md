@@ -13,16 +13,15 @@ Pointers are used to store memory addresses instead of values by allowing direct
 <img width="1000" height="500" alt="PointersinC" src="https://github.com/user-attachments/assets/7f0ca293-1b33-497a-878c-59657220e0dd" />
 
 
-
 # Automatic and Manual Memory Allocation
 
 ## Automatic Memory Allocation
-Automatic Memory Allocation occurs when the system allocates and releases memory on behalf of the programmer which 
-typically is used for local variables and managed environments.
+Automatic Memory Allocation occurs when the system allocates and releases memory which 
+is used for enivroments. 
 
 ## Manual Memory Allocation
-Manual Memory Allocation is when the programmer explicitly requests and frees memory using functions such as 
-new/delete in C++ in order to give them full control of the program but it also poses the risk of memory leaks and errors.
+Manual Memory Allocation is you tell the computer to free memory using functions such as 
+new/delete in C++ in order to give you full control of the program but it also poses the risk of memory leaks and errors.
 
 
 # Smart Pointers (C++ Specific)
