@@ -6,7 +6,7 @@ A Class is a set of properites and behaviors that is also called variables and m
 ## Object
 An object is an instance of a class that contains it's own data
 
-# Instance Variable
+# Instance Variables
 An Instance Varaible is a variable that belongs to a specific object that recives it's own copies of it's own veriables. 
 
 # Member Variables
@@ -64,6 +64,16 @@ Abstract Class are classes that cannot be instantiated and is meant to be subcla
 # Abstract Method
 Abstract Method are methods that are declared without using any implementation anmd can by only accessed by subclasses. 
 
-# Interface 
+# Interfaces 
+Interfaces uses a define set of methods that classes must use to implment as they also contain method signaturess that dont use implementations in order to encourage strict code structure and multiple inheritances of the behavior.
 
- 
+## Virtual Functions (V-Table and Dynamic Dispatch)
+
+# Virtual Functions 
+Virtual Function are used as a way to keep a base class that can also be used to override a subclass.
+
+# V-Table (Virtual Table)
+A virtual table is used in used by programming languages such as C++ in order to determine what should overide the methoed when it executed at runtime. 
+
+# Dynamic Dispatch
+A Dynamic Dispatch is a process of selecting corrected method implemtnation based on the objects actual type of runtime. 
