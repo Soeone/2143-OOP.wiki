@@ -18,20 +18,20 @@ Class Variables are variables that is shared by all instances of the class as it
 # Methods 
 These are functions that are defined in the class itself as it describes the behavior of the object that is created from the class itself. 
 
-### Static Methods and Static Variables 
+# Static Methods and Static Variables 
 
-# Static Methods 
-Static Methods are methods that belongs to the class rather then to the object as they cannot access the variables themselves.
+## Static Methods 
+Static Methods are methods that belong to a class rather then a specific object as it can't directly access instance variables. 
 
-# Static Variables
+## Static Variables
 Static Variables are shared by all instances of the class. 
 
-### Constructors and Destructors
+# Constructors and Destructors
 
-# Constructors
+## Constructors
 Constructors are special methods that are automatically called when the object is created as it cannot access the instance variables directly. 
 
-# Destructor 
+## Destructors 
 Destructores are special methods that are used when the object is destroyed. The main purpose is to release resources such as memory in order to prevent overflow. 
 
 # Encapsulation
