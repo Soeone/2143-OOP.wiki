@@ -1,10 +1,11 @@
 2143-OOP wiki
 ## Catagories
-- [[Classes and Objects]]
-- [[Variables in OOP]]
-- [[Methods in OOP]]
-- [[Special Methods]]
-- [[Core OOP Principles]]
-- [[Polymorphism and Overloading]]
-- [[Advanced OOP Features]]
-- [[Runtime Behavior]]
+- [[[Access Control and Scope](https://github.com/Soeone/2143-OOP/wiki/Access-Control-and-Scope)]]
+- [[Core OOP Concepts](https://github.com/Soeone/2143-OOP/wiki/Core-OOP-Concepts)
+- [Exception Handling and Memory Management](https://github.com/Soeone/2143-OOP/wiki/Exception-Handling-and-Memory-Management)
+- [File Handling, Collections, and Iterators](https://github.com/Soeone/2143-OOP/wiki/File-Handling,-Collections,-and-Iterators)
+- [Object Relationships and Design Princi](https://github.com/Soeone/2143-OOP/wiki/Object-Relationships-and-Design-Principles)
+- [OOP Design Principles and Patterns](https://github.com/Soeone/2143-OOP/wiki/OOP-Design-Principles-and-Patterns)
+- [Other OOP Concepts](https://github.com/Soeone/2143-OOP/wiki/Other-OOP-Concepts)
+- [Testing, Debugging, and Multithreading](https://github.com/Soeone/2143-OOP/wiki/Testing,-Debugging,-and-Multithreading)
+- [UML and Software Modeling](https://github.com/Soeone/2143-OOP/wiki/UML-and-Software-Modeling)
