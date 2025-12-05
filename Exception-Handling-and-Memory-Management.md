@@ -8,7 +8,7 @@ Memory Management refers to how a program allocates, uses, and frees memory duri
 Garbage Collections are used as a tool that automatically removes unused objects from memory to prevent memory leaks.
 
 ## Pointers
-Pointer are used to store memory addresses instead of values by allowing direct control of memory in languages like C and C++.
+Pointers are used to store memory addresses instead of values by allowing direct control of memory in languages like C and C++.
 
 
 # Automatic and Manual Memory Allocation
