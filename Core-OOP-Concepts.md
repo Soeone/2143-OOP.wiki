@@ -1,16 +1,16 @@
 # Classes and Objects
 
 ## Class
-A Class is a set of properites and behaviors that is also called variables and methods
+A Class is a set of properites and behaviors in which it is also called variables and methods
 
 ## Object
-An object is an instance of a class that contains it's own data
+An object is an instance of a class that contains it's own data. 
 
 # Instance Variables
 An Instance Varaible is a variable that belongs to a specific object that recives it's own copies of it's own veriables. 
 
 # Member Variables
-Member Variables are variables that is defined inside a class that represents data and attributes of a class or object. 
+A Member Variable are variables that is defined inside a class that represents data and attributes of a class or object. 
 
 # Class Variables
 Class Variables are variables that is shared by all instances of the class as it belongs to the class itself. 
