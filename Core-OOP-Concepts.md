@@ -65,6 +65,8 @@ When operater overloading, you use operators to give custom meanings to user-def
 # Multiple Inheritance
 Multiple Inheritances are used in classes that can be used to inherit for more than one parent class. Not all languages support multiple inheritance usage. 
 
+<img width="354" height="501" alt="SingleAndMultiple_small" src="https://github.com/user-attachments/assets/6292c9c8-2715-4114-8056-6e05ede4dcaa" />
+
 # Abstract Classes and Abstract Methods
 
 ## Abstract Class 
@@ -92,3 +94,4 @@ A Dynamic Dispatch is a process of selecting corrected method implemtnation base
 2. https://tapkaa.com/2013/02/c-sample-code-to-display-operator-overloading (Image)
 3. https://www.educative.io/answers/constructor-and-destructor-calling-order-using-inheritance-in-cpp (Image) 
 4. https://www.linkedin.com/pulse/mastering-encapsulation-c-leveraging-access-robust-code-grigoras-qfmhe (Image)
+5. https://cs.smu.ca/~porter/csc/common_341_342/notes/oop_3pillars.html
