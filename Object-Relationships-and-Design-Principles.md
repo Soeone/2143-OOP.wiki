@@ -9,6 +9,7 @@ Aggregation is a type of association where one object contains or references ano
 ## Composition
 Composition is a form of aggregation where one object fully owns another object as the contained object cannot exist without the parent object.
 
+<img width="281" height="179" alt="image" src="https://github.com/user-attachments/assets/d5bea46a-e4cc-48c8-b1f0-64716949302c" />
 
 # Composition vs Aggregation
 Composition vs Aggregation compares two relationships where composition represents having a strong ownership with a dependent lifepsan , while aggregation has a weak ownership with independent lifespan.
@@ -55,7 +56,13 @@ Mixin Classes are classes made to provide extra reusable functionality to other 
 # Type Hinting and Type Safety in OOP
 
 ## Type Hinting
-Type Hinting is the practice of adding type information to variables, method parameters, and return values in order to help prevent errors in the code that makes it crash.
+Type Hinting is the practice of adding type information in order to help prevent errors in the code that makes it crash.
 
 ## Type Safety
 Type Safety makes sure that operations in a program are performed on data types that are not only compatable but checks that it reduces type-related errors in order to make the program more reliable. 
+
+(Sources Used)
+1. https://softwareengineering.stackexchange.com/questions/235313/uml-class-diagram-notations-differences-between-association-aggregation-and-co
+2. https://learn.microsoft.com/en-us/cpp/cpp/classes-and-structs-cpp
+3. https://learn.microsoft.com/en-us/dotnet/csharp/delegates-overview
+4. https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/oop
