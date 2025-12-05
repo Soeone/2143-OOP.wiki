@@ -15,7 +15,7 @@ Composition vs Aggregation compares two relationships where composition represen
 
 
 # Delegation
-Delegation is when one object hands off a job for executing a task to another object. It is often used as an alternative to inheritance for flexable coding.
+Delegation is when one object hands off a job for executing a task to another object as it is often used as an alternative to inheritance for flexable coding.
 
 
 # Cohesion and Coupling
