@@ -5,10 +5,10 @@ Exception Handling lets a program catch and manage errors so it can continue run
 Memory Management refers to how a program allocates, uses, and frees memory during execution.
 
 ## Garbage Collection
-Garbage Collection automatically removes unused objects from memory to prevent memory leaks.
+Garbage Collections is a tool that automatically removes unused objects from memory to prevent memory leaks.
 
 ## Pointers
-Pointers store memory addresses instead of values by allowing direct control of memory in languages like C and C++.
+Pointer are used to store memory addresses instead of values by allowing direct control of memory in languages like C and C++.
 
 
 # Automatic and Manual Memory Allocation
