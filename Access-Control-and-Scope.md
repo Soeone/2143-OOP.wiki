@@ -23,4 +23,4 @@ Friends in C++ are functions or classes that are allowed to access the private a
 
 
 # Namespace and Scope in OOP
-Namespaces group related classes to prevent naming conflicts meanwhile scope defines where variables and methods can be accessed within a program.
+Namespaces group related classes are made to prevent naming conflicts while scope defines where variables and methods can be accessed within a program.
