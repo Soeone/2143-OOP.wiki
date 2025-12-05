@@ -4,7 +4,7 @@ In Object-Oriented Programing, this is important because it allows file operatio
 
 
 # Collections and Iterators
-Collections are data structures that store groups of objects within the system such as lists, sets, maps, or queues. 
+Collections are data structures that hold groups of objects such as lists, sets, maps, or queues.
 The way that they are used is that it allow developers to manage and organize multiple objects  more efficiently.
 
 ## Iterators
